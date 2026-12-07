@@ -1,38 +1,65 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.big-container {
+  background-color: white;
+  padding: 0 16px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.navbar-container {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
+  gap: 16px;
+  min-height: 50px;
+}
+
+.search-btn {
+  flex: 1;
+  max-width: 400px;
+}
+
+.search-btn input {
+  width: 100%;
+  padding: 6px 10px;
+}
+
+.form-login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  box-sizing: border-box;
 }
 
-.App-link {
-  color: #61dafb;
+.sub-form-login-container {
+  width: 100%;
+  max-width: 340px;
+  position: relative;
+  left: 300px;
+  padding: 28px 32px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-sizing: border-box;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.sub-form-login-container h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.sub-form-login-container p {
+  margin: 12px 0 6px;
+  font-size: 14px;
+}
+
+.sub-form-login-container input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
 }

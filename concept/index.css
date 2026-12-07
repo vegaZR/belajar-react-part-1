@@ -1,0 +1,31 @@
+.big-container {
+
+}
+
+.navbar-container {
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    align-items: center;
+}
+
+.navbar-container input {
+    width: 430%;
+}
+
+.form-login-container {
+    /* background-color: red; */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sub-form-login-container {
+    /* background-color: blue; */
+    padding: 20px 40px 80px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+}
+
