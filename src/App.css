@@ -23,22 +23,24 @@
 .search-btn input {
   width: 100%;
   padding: 6px 10px;
+  border-radius: 20px;
+  border: transparent;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
 }
 
 .form-login-container {
-  min-height: 100vh;
-  width: 100%;
+  /* background-color: red; */
+  height: 80vh;
+  align-items: center;
   display: flex;
   justify-content: center;
-  align-items: center;
-  box-sizing: border-box;
+  
 }
 
+
+
 .sub-form-login-container {
-  width: 100%;
-  max-width: 340px;
-  position: relative;
-  left: 300px;
+  width: 50%;
   padding: 28px 32px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
   border-radius: 20px;
@@ -62,4 +64,8 @@
   border: 1px solid #cbd5e1;
   border-radius: 8px;
   box-sizing: border-box;
+}
+
+.sub-form-login-container button {
+  margin-left: 110px ;
 }
